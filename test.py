@@ -24,6 +24,20 @@ pipeline = (
 
 cap = cv2.VideoCapture(pipeline, cv2.CAP_GSTREAMER)
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 while True:
     ret, frame = cap.read()
 
@@ -59,6 +73,14 @@ while True:
             cv2.circle(frame, point, 6 if i in finger_tips else 4, color, -1)
 
     cv2.imshow("MediaPipe Hand Detection", frame)
+
+
+
+
+
+
+
+    
 
 hand_detector.close()
 cap.release()

@@ -2,8 +2,7 @@ import numpy as np
 import cv2
 import time
 
-
-# 초록 LAB lower/upper range
+# 초록 LAB lower/upper ranges
 green_lower = np.array([30, 60, 90], dtype=np.uint8)
 green_upper = np.array([230, 115, 180], dtype=np.uint8)
 
